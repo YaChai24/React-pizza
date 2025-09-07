@@ -1,0 +1,41 @@
+.root {
+   
+   li {
+   display: inline-flex;
+   justify-content: center;
+   align-items: center;
+   margin-right: 10px;
+
+   a {
+      text-align: center;
+      line-height: 42px;
+      width: 45px;
+      height: 45px;
+      border: 1px solid #FE5F1E;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: all 0.1s ease;;
+      color: #FE5F1E;
+
+
+      &:hover {
+      background-color: #FE5F1E;
+      color: #fff;
+      }
+
+      &:active {
+        background-color: #702d12;
+      }
+   }
+ }
+
+
+ :global {
+   .selected {
+     a {
+      background-color: #FE5F1E;
+      color: #fff;
+     }
+   }
+ }
+}
